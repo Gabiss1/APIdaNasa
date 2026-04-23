@@ -15,4 +15,5 @@ Aplicação web construída em **REACT** e **VITE** que consome a API **Atronomy
 ## Deploy
 
 A aplicação está disponível online através da plataforma Vercel.
+<br>
 Link: https://api-da-nasa-ten.vercel.app/
